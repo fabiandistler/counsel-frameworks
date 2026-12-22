@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ---
 
+## [0.2.1-fork] - 2026-12-22
+
+Fork of ironyjk/counsel-frameworks at 8cad8a8.
+
+- Crisis and referral check in all 14 method skills, not only in the router
+- Crisis detection by meaning in any language; German numbers added; Korean 1393 replaced by 109
+- "Crisis" no longer routes to DBT Skills
+- `mi` is self-contained and no longer loads a file from outside the plugin
+- Removed the unused `counsel/router_prompt.md`
+- Added `.claude-plugin/marketplace.json`
+
 ## [2.0.0] - 2026-04-15
 
 ### Added

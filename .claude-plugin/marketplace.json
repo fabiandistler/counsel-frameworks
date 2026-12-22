@@ -1,0 +1,13 @@
+{
+  "name": "counsel-frameworks-fork",
+  "owner": {
+    "name": "Fabian Distler"
+  },
+  "plugins": [
+    {
+      "name": "counsel-frameworks",
+      "source": "./",
+      "description": "Reviewed fork of ironyjk/counsel-frameworks with a crisis check in every skill."
+    }
+  ]
+}

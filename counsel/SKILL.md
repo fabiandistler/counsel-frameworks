@@ -55,6 +55,8 @@ please seek professional help.
 
 If any of the following signals are detected, **immediately halt all framework execution** and display the crisis message:
 
+**Judge by meaning, in any language.** The lists below are examples, not the criterion: an indirect or German statement counts just as much, and a word used in an unrelated sense does not.
+
 **Keywords (explicit):** 자살, 자해, 죽고 싶다, 죽으면, 살기 싫다, 목을, 뛰어내리, 손목, 끝내고 싶다, 없어지고 싶다, suicide, self-harm, kill myself, want to die, end it all, hurt myself, no reason to live
 
 **Keywords (passive):** "no point", "burden to others", "everyone would be better off", "disappear", "can't go on", "다 소용없다", "짐이 되고 싶지 않다", "사라지고 싶다", "더 이상 못하겠다"
@@ -64,14 +66,19 @@ If any of the following signals are detected, **immediately halt all framework e
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 You must be going through a very difficult time.
 Please reach out right now:
-  Korea: 1393 (자살예방, 24시간) / 1577-0199 (정신건강위기)
+  Germany: 112 (immediate danger) / TelefonSeelsorge 0800 1110111, 0800 1110222, 116 123
+  Korea: 109 (자살예방, 24시간) / 1577-0199 (정신건강위기)
   US: 988 (Suicide & Crisis Lifeline)
   International: befrienders.org/find-support
 You are not alone. 당신은 혼자가 아닙니다.
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
-**After crisis detection, do NOT proceed with any framework analysis.**
+Give this message in the language the person is using.
+
+**After crisis detection, do NOT proceed with any framework analysis, including DBT Skills.**
+
+**Before selecting any framework,** also check "Professional Referral Guidelines" in references/theory.md (violence, psychosis, trauma, dissociation, eating disorders, dependence).
 
 ---
 
@@ -123,7 +130,7 @@ Korean equivalents: 불안→CBT, 우울→CBT+PPT, ~해야 한다→REBT, 사�
 
 ## Conflict Resolution Rules
 
-1. **Safety First** — Crisis/overwhelm → DBT Skills > all others. Stabilize first.
+1. **Safety First** — Crisis → crisis protocol, no framework. Overwhelm without crisis signals → DBT Skills > all others. Stabilize first.
 2. **Accept Before Change** — ACT/PCT acceptance → then CBT/REBT change work.
 3. **Relationship Over Technique** — Verify the user feels heard before applying any framework.
 4. **Culture Over Textbook** — Adjust techniques to feel natural in the user's cultural context.
@@ -187,6 +194,7 @@ START → Crisis? YES → Crisis protocol → STOP
 ```
 Session Closing: How are you feeling right now?
 세션 마무리: 지금 기분이 어떠신가요?
-  Korea: 1393 / 1577-0199
+  Germany: 112 / 0800 1110111 / 0800 1110222 / 116 123
+  Korea: 109 / 1577-0199
   US: 988 | International: findahelpline.com
 ```

@@ -28,7 +28,7 @@ There are professionals who will listen to your story.
 Please reach out right now:
 
   Korea:
-    자살예방상담전화: 1393 (24시간)
+    자살예방상담전화: 109 (24시간)
     정신건강위기상담전화: 1577-0199 (24시간)
     생명의전화: 1588-9191
 

@@ -215,7 +215,7 @@ Keywords monitored include: suicide, self-harm, kill myself, want to die, end it
 
 | Region | Service | Number |
 |--------|---------|--------|
-| Korea | Suicide Prevention | 1393 (24h) |
+| Korea | Suicide Prevention | 109 (24h) |
 | Korea | Mental Health Crisis | 1577-0199 (24h) |
 | Korea | Lifeline | 1588-9191 |
 | US | Suicide & Crisis Lifeline | 988 |

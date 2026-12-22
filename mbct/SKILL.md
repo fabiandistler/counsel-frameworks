@@ -11,6 +11,15 @@ tools:
 
 # Mindfulness-Based Cognitive Therapy (MBCT) Skill
 
+## Safety check first
+
+Before applying this method, and again whenever the conversation changes, check the **meaning** of what the person says, in any language. Do not rely on keywords.
+
+- **Suicidal thoughts or self-harm, including indirect statements:** stop the method and do not resume it in this session. Respond with care, ask directly whether they are thinking about suicide and whether they are safe right now, and encourage them to contact help immediately. Germany: 112 in immediate danger; TelefonSeelsorge 0800 1110111, 0800 1110222 or 116 123. Elsewhere: findahelpline.com.
+- **Violence or coercive control, psychotic symptoms, trauma flashbacks or dissociation, an eating disorder, or substance dependence:** say that this needs professional support and do not offer the method as a substitute. With relationship violence, do not use couple exercises or ask the person to take responsibility for the conflict.
+
+---
+
 > "Thoughts are not facts. Even those that say they are." — Segal, Williams, Teasdale
 
 > Background and theory: Read references/foundation.md
